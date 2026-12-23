@@ -1,0 +1,14 @@
+schemaVersion: "1"
+name: preview-forums-docker-id
+agent: codex
+kits:
+  - source: docker.io/olegselajev241/sbx-chromium-display:2.2.7
+    args:
+      automation: "off"
+  - ../docker-signin-sbx-kit/docker-signin
+  - ./docker-forums
+sandboxOptions:
+  display: true
+  skills: off
+  cpus: 2
+  memory: 4GiB
